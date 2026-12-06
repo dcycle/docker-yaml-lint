@@ -14,3 +14,5 @@ For example, with all files in a project:
       -v "$(pwd)":/app/code dcycle/yaml-lint:3 -s "code/$"
 
 See [this project on the Docker Hub](https://hub.docker.com/r/dcycle/yaml-lint/).
+
+This is a random string to trigger rebuilding: D3719779-9F3C-4850-AE35-FC67E39B4C5B
